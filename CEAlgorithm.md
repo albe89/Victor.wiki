@@ -61,7 +61,7 @@ Exemple: _CEmain -i input_1cpc -j input_1col.pdb -c L -d A_
 
 ##Additional information:
 
-The Eigen library and Kabasch algorithm have been used and integreted in the Victor project in the tool section.
+The Eigen library and Kabsch algorithm have been used and integreted in the Victor project in the tool section.
 
 ##future work:
 
