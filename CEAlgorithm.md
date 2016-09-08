@@ -63,7 +63,7 @@ Exemple: _CEmain -i input_1cpc -j input_1col.pdb -c L -d A_
 
 The Eigen library and Kabsch algorithm have been used and integreted in the Victor project in the tool section.
 
-##future work:
+##Future work:
 
 The unit test of the main funtions are not finished so not inclued in the project yet.
 The last optimization of the path using the z score for statistical relevance is not implemented yet.
